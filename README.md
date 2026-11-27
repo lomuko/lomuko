@@ -1,16 +1,39 @@
-## Hi there 👋
+## Hi there, I'm David 👋
 
-<!--
-**lomuko/lomuko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI-Driven Software Engineer
 
-Here are some ideas to get you started:
+**I turn ideas into real software products using AI.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build complete applications by combining AI-powered development tools with software engineering principles.
+
+My workflow revolves around **Claude Code** and **Cursor**, using AI as a development partner to explore ideas, design solutions, implement features and ship functional products.
+
+### ⚡ What I'm Focused On
+
+- 🚀 Building complete applications with AI.
+- 🤖 Exploring AI-powered development workflows.
+- 🧩 Turning ideas into functional products.
+- 🏗️ Designing clean and maintainable software architectures.
+- ⚙️ Automating workflows and solving real-world problems.
+- 💡 Experimenting with new ways to build software.
+
+### 🛠️ My Toolkit
+
+- **AI Development:** Claude Code, Cursor
+- **Engineering:** Software Architecture, Clean Code, API Design
+- **Approach:** AI-Driven Development, Rapid Prototyping, Product Engineering
+
+### 🌟 What You'll Find Here
+
+A collection of projects, experiments and products built with an AI-first development mindset.
+
+I enjoy exploring ideas, building useful tools and turning concepts into working applications.
+
+### 🤝 Let's Connect
+
+- 🌐 Website: [davidtor.es](https://davidtor.es)
+- 📧 Email: [mail@davidtor.es]
+
+---
+
+**Think. Build. Iterate. Ship.** 🚀
