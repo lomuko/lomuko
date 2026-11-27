@@ -1,16 +1,18 @@
+### Hi 👋
 
+```kotlin
 class AboutMe {
 
-    val name = "David Tortajada"
+    val name = "👤 David Tortajada"
     val username = "lomuko"
     val role = "AI-Driven Software Engineer"
     val website = "https://davidtor.es"
 
     val currentFocus = listOf(
-        "AI-driven software development",
-        "Building complete applications with AI",
-        "AI-powered development workflows",
-        "Product engineering & software architecture"
+        "✅ AI-driven software development",
+        "✅ Building complete applications with AI",
+        "✅ AI-powered development workflows",
+        "✅ Product engineering & software architecture"
     )
 
     val tools = listOf(
@@ -29,6 +31,8 @@ class AboutMe {
 
     fun sayHello() {
         println("Hi! I'm $name 👋")
+        println("\n💡 Currently focused on:")
+        currentFocus.forEach { println(it) }
         println("Building software with AI 🚀")
         println("Let's create something meaningful!")
     }
